@@ -1,5 +1,11 @@
 # THE FROZEN CANAL LOCKHOUSE AT BRACKENREACH
 
+[![make.fun](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/AstraNex325/frozen-canal-lockhouse-escape-room/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/AstraNex325/frozen-canal-lockhouse-escape-room/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+
+Entry for the [make.fun escape room bounty](https://make.fun/bounty/best-escape-room-game-20261221-1600).
+
 Night lock-keeper, ice-jam flood surge: crack the gate and flood the market,
 or melt it slow and strain the dam.
 
